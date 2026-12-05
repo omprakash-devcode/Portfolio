@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Om Prakash_Portfolio</title>
+    <title>Om Prakash | Portfolio</title>
 
     <link rel="stylesheet" href="design.css">
 </head>
@@ -14,18 +14,26 @@
 <body>
 
     <!-- Navigation Bar -->
+
     <header>
         <nav class="navbar">
 
             <a href="#home" class="logo">Om</a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+
             </ul>
 
         </nav>
@@ -33,6 +41,7 @@
 
 
     <!-- Home Section -->
+
     <section class="hero" id="home">
 
         <div class="hero-content">
@@ -45,10 +54,16 @@
 
             <h2>Computer Science Engineering Student</h2>
 
+            <p class="typing-text">
+                Interested in <span id="typing"></span>
+            </p>
+
             <p class="hero-description">
+
                 I am a Computer Science undergraduate interested in
                 problem solving, software development and web technologies.
                 I enjoy learning new concepts and building projects.
+
             </p>
 
             <div class="hero-buttons">
@@ -65,26 +80,33 @@
 
         </div>
 
+
         <div class="hero-image">
+
             <div class="profile-circle">
                 OP
             </div>
+
         </div>
 
     </section>
 
 
     <!-- About Section -->
+
     <section class="section" id="about">
 
         <div class="section-heading">
+
             <p>GET TO KNOW ME</p>
             <h2>About Me</h2>
+
         </div>
 
         <div class="about-content">
 
             <p>
+
                 Hello! I am Om Prakash Sahu, a second year B.Tech Computer Science
                 and Engineering student at NIT Rourkela.
 
@@ -93,6 +115,7 @@
 
                 I am continuously improving my programming skills
                 and exploring new technologies through practical projects.
+
             </p>
 
         </div>
@@ -101,33 +124,44 @@
 
 
     <!-- Skills Section -->
+
     <section class="section skills-section" id="skills">
 
         <div class="section-heading">
+
             <p>WHAT I KNOW</p>
             <h2>Technical Skills</h2>
+
         </div>
 
         <div class="skills-container">
 
             <div class="skill-card">
+
                 <h3>Programming</h3>
                 <p>C++</p>
+
             </div>
 
             <div class="skill-card">
+
                 <h3>Core Concepts</h3>
                 <p>Data Structures & Algorithms</p>
+
             </div>
 
             <div class="skill-card">
+
                 <h3>Web Development</h3>
-                <p>HTML, CSS</p>
+                <p>HTML, CSS, JavaScript</p>
+
             </div>
 
             <div class="skill-card">
+
                 <h3>Tools</h3>
                 <p>GitHub, VS Code</p>
+
             </div>
 
         </div>
@@ -136,11 +170,14 @@
 
 
     <!-- Education Section -->
+
     <section class="section" id="education">
 
         <div class="section-heading">
+
             <p>MY ACADEMIC BACKGROUND</p>
             <h2>Education</h2>
+
         </div>
 
         <div class="education-card">
@@ -159,11 +196,14 @@
 
 
     <!-- Projects Section -->
+
     <section class="section projects-section" id="projects">
 
         <div class="section-heading">
+
             <p>WHAT I HAVE BUILT</p>
             <h2>My Projects</h2>
+
         </div>
 
         <div class="projects-container">
@@ -175,21 +215,29 @@
                 <h3>CodeNext</h3>
 
                 <p>
+
                     A website landing page created using HTML and CSS,
                     featuring a navigation bar, hero section and
                     login interface.
+
                 </p>
 
                 <div class="project-tech">
+
                     <span>HTML</span>
                     <span>CSS</span>
+
                 </div>
 
-                <a href="https://omprakash-devcode.github.io/CodeNext/" target="_blank">
+                <a href="https://omprakash-devcode.github.io/CodeNext/"
+                   target="_blank" rel="noopener noreferrer">
                     Live Demo
                 </a>
-                <br>
-                <a href="https://github.com/omprakash-devcode/CodeNext" target="_blank">
+
+                <br><br>
+
+                <a href="https://github.com/omprakash-devcode/CodeNext"
+                   target="_blank" rel="noopener noreferrer">
                     View Source Code
                 </a>
 
@@ -201,29 +249,39 @@
 
 
     <!-- Contact Section -->
+
     <section class="section contact-section" id="contact">
 
         <div class="section-heading">
+
             <p>LET'S CONNECT</p>
             <h2>Contact Me</h2>
+
         </div>
 
         <div class="contact-content">
 
             <p>
+
                 Feel free to connect with me for opportunities
                 and discussions.
+
             </p>
 
             <a href="mailto:omprakashsahu9949@gmail.com"
                class="btn primary-btn">
-                    Send Me an Email
+
+                Send Me an Email
+
             </a>
 
             <a href="https://github.com/omprakash-devcode"
                target="_blank"
+               rel="noopener noreferrer"
                class="github-link">
+
                 Visit My GitHub Profile →
+
             </a>
 
         </div>
@@ -231,10 +289,31 @@
     </section>
 
 
+    <!-- Back To Top Button -->
+
+    <button id="back-to-top" title="Go to top"
+        aria-label="Back to top">
+
+        ↑
+
+    </button>
+
+
     <!-- Footer -->
+
     <footer>
-        <p>© 2026 Om Prakash. Built with HTML & CSS.</p>
+
+        <p>
+            © <span id="year"></span> Om Prakash.
+            Built with HTML, CSS & JavaScript.
+        </p>
+
     </footer>
+
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
 
 </body>
 </html>
