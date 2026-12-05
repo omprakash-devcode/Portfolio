@@ -1,4 +1,6 @@
 
+/* 1. BASIC SETTINGS */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +13,7 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-image: url("photo.jpg"); 
+    background-image: url("photo.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -20,7 +22,7 @@ body {
     line-height: 1.6;
 }
 
-/* Dark overlay for better text visibility */
+/* DARK BACKGROUND OVERLAY */
 
 body::before {
     content: "";
@@ -33,9 +35,8 @@ body::before {
     z-index: -1;
 }
 
-/*
-   2. NAVIGATION BAR
- */
+
+/* 2. NAVIGATION BAR */
 
 header {
     width: 100%;
@@ -56,6 +57,7 @@ header {
     font-size: 26px;
     font-weight: bold;
     color: #38bdf8;
+    text-decoration: none;
 }
 
 .nav-links {
@@ -75,8 +77,22 @@ header {
     color: #38bdf8;
 }
 
-/*
-   3. HERO SECTION */
+.nav-links a.active {
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #38bdf8;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* 3. HERO SECTION */
 
 .hero {
     min-height: 90vh;
@@ -108,8 +124,21 @@ header {
 
 .hero-content h2 {
     font-size: 25px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     color: #d1d5db;
+}
+
+.typing-text {
+    color: #d1d5db;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+#typing {
+    color: #38bdf8;
+    font-weight: bold;
+    border-right: 2px solid #38bdf8;
+    padding-right: 4px;
 }
 
 .hero-description {
@@ -118,9 +147,8 @@ header {
     margin-bottom: 30px;
 }
 
-/* 
-   4. BUTTONS
- */
+
+/* 4. BUTTONS */
 
 .btn {
     display: inline-block;
@@ -132,29 +160,28 @@ header {
     transition: 0.3s;
 }
 
-.btn-primary {
+.primary-btn {
     background: #38bdf8;
     color: #07111f;
 }
 
-.btn-primary:hover {
+.primary-btn:hover {
     background: #0ea5e9;
     transform: translateY(-3px);
 }
 
-.btn-secondary {
+.secondary-btn {
     border: 2px solid #38bdf8;
     color: white;
 }
 
-.btn-secondary:hover {
+.secondary-btn:hover {
     background: #38bdf8;
     color: #07111f;
 }
 
-/* 
-   5. PROFILE CIRCLE
- */
+
+/* 5. PROFILE CIRCLE */
 
 .hero-image {
     display: flex;
@@ -177,9 +204,8 @@ header {
     box-shadow: 0 0 30px rgba(56, 189, 248, 0.3);
 }
 
-/* 
-   6. COMMON SECTION SETTINGS
-*/
+
+/* 6. COMMON SECTION SETTINGS */
 
 .section {
     padding: 80px 10%;
@@ -188,17 +214,21 @@ header {
 
 .section-heading {
     text-align: center;
-    font-size: 35px;
     margin-bottom: 40px;
 }
 
-.section-heading span {
+.section-heading p {
     color: #38bdf8;
+    font-size: 14px;
+    margin-bottom: 5px;
 }
 
-/*
-   7. ABOUT SECTION
- */
+.section-heading h2 {
+    font-size: 35px;
+}
+
+
+/* 7. ABOUT SECTION */
 
 .about-content {
     max-width: 850px;
@@ -215,9 +245,8 @@ header {
     font-size: 17px;
 }
 
-/* 
-   8. SKILLS SECTION
-*/
+
+/* 8. SKILLS SECTION */
 
 .skills-container {
     display: flex;
@@ -250,9 +279,8 @@ header {
     background: rgba(56, 189, 248, 0.12);
 }
 
-/*
-   9. EDUCATION SECTION
- */
+
+/* 9. EDUCATION SECTION */
 
 .education-card {
     max-width: 700px;
@@ -274,9 +302,8 @@ header {
     margin-bottom: 5px;
 }
 
-/*
-   10. PROJECTS SECTION
- */
+
+/* 10. PROJECTS SECTION */
 
 .projects-container {
     display: flex;
@@ -294,6 +321,13 @@ header {
     transition: 0.3s;
 }
 
+.project-number {
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
 .project-card h3 {
     color: #38bdf8;
     margin-bottom: 12px;
@@ -302,6 +336,20 @@ header {
 .project-card p {
     color: #d1d5db;
     margin-bottom: 18px;
+}
+
+.project-tech {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.project-tech span {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 13px;
 }
 
 .project-card a {
@@ -319,9 +367,8 @@ header {
     border-color: #38bdf8;
 }
 
-/* 
-   11. CONTACT SECTION
- */
+
+/* 11. CONTACT SECTION */
 
 .contact-content {
     max-width: 700px;
@@ -334,21 +381,26 @@ header {
 
 .contact-content p {
     color: #d1d5db;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
-.contact-content a {
+.contact-content .primary-btn {
+    color: #07111f;
+}
+
+.github-link {
+    display: block;
+    margin-top: 20px;
     color: #38bdf8;
     text-decoration: none;
 }
 
-.contact-content a:hover {
+.github-link:hover {
     text-decoration: underline;
 }
 
-/* 
-   12. FOOTER
- */
+
+/* 12. FOOTER */
 
 footer {
     text-align: center;
@@ -358,9 +410,48 @@ footer {
     margin-top: 40px;
 }
 
-/* 
-   13. RESPONSIVE DESIGN
- */
+
+/* 13. BACK TO TOP BUTTON */
+
+#back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #38bdf8;
+    color: #07111f;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    display: none;
+    z-index: 200;
+    transition: 0.3s;
+}
+
+#back-to-top:hover {
+    background: #0ea5e9;
+    transform: translateY(-5px);
+}
+
+
+/* 14. SCROLL REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* 15. RESPONSIVE DESIGN */
 
 @media (max-width: 700px) {
 
@@ -369,14 +460,26 @@ footer {
     }
 
     .navbar {
-        flex-direction: column;
-        gap: 15px;
+        position: relative;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
     }
 
     .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding-top: 15px;
         gap: 12px;
+    }
+
+    .nav-links.show {
+        display: flex;
     }
 
     .hero {
@@ -393,6 +496,17 @@ footer {
         font-size: 21px;
     }
 
+    .hero-buttons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .btn {
+        margin-right: 0;
+    }
+
     .profile-circle {
         width: 180px;
         height: 180px;
@@ -403,7 +517,7 @@ footer {
         padding: 60px 7%;
     }
 
-    .section-heading {
+    .section-heading h2 {
         font-size: 28px;
     }
 
@@ -411,4 +525,24 @@ footer {
     .project-card {
         width: 100%;
     }
+
 }
+
+
+/* 16. ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
